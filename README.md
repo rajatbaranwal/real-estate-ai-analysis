@@ -36,6 +36,12 @@ Database (MongoDB)
      ↓
 Frontend Visualization (Charts & Insights)
 
+## 📸 Application Screenshot
+
+### 🏠 Real Estate AI Analysis Dashboard
+
+![Real Estate AI Analysis Dashboard](screenshots/full-dashboard.png)
+
 🛠️ Technology Stack
 Frontend
 
